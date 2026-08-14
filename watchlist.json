@@ -1,0 +1,20 @@
+{
+  "_설명": "여기만 고치면 됩니다. query 는 뉴스 검색어입니다. 비워두면 label 로 검색합니다.",
+  "days_stock": 3,
+  "days_macro": 2,
+  "max_items": 5,
+  "entries": [
+    { "id": "kr-macro", "label": "한국 경제", "ticker": "KOSPI", "market": "KR", "kind": "macro", "query": "코스피 OR 금리 OR 환율 OR 물가 경제" },
+    { "id": "us-macro", "label": "미국 경제", "ticker": "MACRO", "market": "US", "kind": "macro", "query": "Fed OR inflation OR jobs report OR S&P 500" },
+
+    { "id": "005930", "label": "삼성전자", "ticker": "005930", "market": "KR", "kind": "stock", "query": "삼성전자" },
+    { "id": "000660", "label": "SK하이닉스", "ticker": "000660", "market": "KR", "kind": "stock", "query": "SK하이닉스" },
+    { "id": "035420", "label": "네이버", "ticker": "035420", "market": "KR", "kind": "stock", "query": "네이버 NAVER 실적" },
+    { "id": "005380", "label": "현대차", "ticker": "005380", "market": "KR", "kind": "stock", "query": "현대차" },
+
+    { "id": "NVDA", "label": "엔비디아", "ticker": "NVDA", "market": "US", "kind": "stock", "query": "Nvidia stock" },
+    { "id": "AAPL", "label": "애플", "ticker": "AAPL", "market": "US", "kind": "stock", "query": "Apple stock" },
+    { "id": "TSLA", "label": "테슬라", "ticker": "TSLA", "market": "US", "kind": "stock", "query": "Tesla stock" },
+    { "id": "MSFT", "label": "마이크로소프트", "ticker": "MSFT", "market": "US", "kind": "stock", "query": "Microsoft stock" }
+  ]
+}
